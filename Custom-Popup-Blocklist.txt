@@ -1,0 +1,8 @@
+[Adblock Plus 2.0]
+! Title: Custom Popup Blocklist
+! Version: 1.0
+
+||duckier.com^$document
+||duckier.com^$popup
+||werbedomain.com^$document
+||andere-werbedomain.com^$document
